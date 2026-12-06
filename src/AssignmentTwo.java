@@ -321,18 +321,18 @@ public class AssignmentTwo {
 
         Runnable rideTask = () -> {
             for (int i = 0; i < 3; i++) {
-                int before = ride.historySize();
-                ride.runCycle();
-                int after = ride.historySize();
-                total.addAndGet(after - before);
+                int served = ride.runCycle();
+                if (served > 0) {
+                    total.addAndGet(served);
+                }
             }
         };
         Runnable showTask = () -> {
             for (int i = 0; i < 3; i++) {
-                int before = show.historySize();
-                show.runCycle();
-                int after = show.historySize();
-                total.addAndGet(after - before);
+                int served = show.runCycle();
+                if (served > 0) {
+                    total.addAndGet(served);
+                }
             }
         };
 

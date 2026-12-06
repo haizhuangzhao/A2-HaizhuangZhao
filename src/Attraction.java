@@ -322,19 +322,20 @@ public abstract class Attraction implements Inspectable {
      * and the cycle counter is incremented. If the cycle may not run, the
      * reason is printed and nothing changes.
      *
-     * @return {@code true} if a cycle ran, {@code false} otherwise
+     * @return the number of visitors served in this cycle (0 for a cycle that
+     *         ran to an empty house), or -1 if the cycle did not run
      */
-    public boolean runCycle() {
+    public int runCycle() {
         if (closed) {
             System.out.println(name + " refuses to run: it is closed for inspection.");
-            return false;
+            return -1;
         }
         if (operator == null) {
             System.out.println(name + " refuses to run: no operator assigned.");
-            return false;
+            return -1;
         }
         if (!canRunCycle()) {
-            return false;
+            return -1;
         }
 
         int served = 0;
@@ -353,7 +354,7 @@ public abstract class Attraction implements Inspectable {
             System.out.println(name + " completed a cycle serving " + served
                     + " visitor(s) (" + cyclesRun + " cycle(s) total).");
         }
-        return true;
+        return served;
     }
 
     /**
