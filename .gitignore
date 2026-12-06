@@ -1,0 +1,14 @@
+# Compiled classes
+out/
+*.class
+
+# Runtime artifacts produced by the simulation
+park-backup*.txt
+does-not-exist.txt
+
+# IDE / OS files
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
