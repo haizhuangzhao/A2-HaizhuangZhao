@@ -11,6 +11,9 @@
  * regardless of any other differing fields. This is what lets the park count
  * a visitor who attends several attractions only once, and lets the visit
  * history check whether a particular visitor already appears in it.</p>
+ *
+ * @author Haizhuang Zhao
+ * @version 1.0
  */
 public class Visitor extends Person implements Comparable<Visitor> {
 

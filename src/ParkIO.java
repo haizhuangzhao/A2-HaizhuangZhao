@@ -25,6 +25,9 @@ import java.util.List;
  * closed, whether an operation succeeds or fails. A missing or unreadable
  * file, or a single malformed line, is reported and skipped rather than
  * crashing the program or losing the rest of the park's data.</p>
+ *
+ * @author Haizhuang Zhao
+ * @version 1.0
  */
 public final class ParkIO {
 

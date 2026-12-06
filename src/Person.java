@@ -12,7 +12,8 @@
  * only be set through the constructors, which validate their arguments and
  * refuse to build an object that would be in an invalid state.</p>
  *
- * @author PROG2004 student
+ * @author Haizhuang Zhao
+ * @version 1.0
  */
 public abstract class Person {
 

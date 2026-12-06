@@ -14,6 +14,9 @@
  * current status, and reopen afterwards. Anything specific to running an
  * attraction deliberately has no place here, because a toilet must also be
  * able to honour the same contract.</p>
+ *
+ * @author Haizhuang Zhao
+ * @version 1.0
  */
 public interface Inspectable {
 

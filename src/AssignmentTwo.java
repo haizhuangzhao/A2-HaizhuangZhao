@@ -15,7 +15,8 @@ import java.util.concurrent.TimeUnit;
  * <p>There is no user interface: every method that changes state prints a
  * clear message, so the entire simulation can be read from the console.</p>
  *
- * @author PROG2004 student
+ * @author Haizhuang Zhao
+ * @version 1.0
  */
 public class AssignmentTwo {
 

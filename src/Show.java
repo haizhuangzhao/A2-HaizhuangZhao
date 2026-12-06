@@ -7,6 +7,9 @@
  * inspected for technical reasons, so - unlike a {@link Ride} - it does not
  * need a technical inspection. It still inherits the basic inspectable
  * behaviour from {@link Attraction}, but the park does not call it.</p>
+ *
+ * @author Haizhuang Zhao
+ * @version 1.0
  */
 public class Show extends Attraction {
 

@@ -4,6 +4,9 @@
  * <p>In addition to the shared person details, a staff member has a job title
  * and an employment status (full-time or part-time). A staff member may be
  * assigned as the operator of at most one attraction at a time.</p>
+ *
+ * @author Haizhuang Zhao
+ * @version 1.0
  */
 public class Staff extends Person {
 

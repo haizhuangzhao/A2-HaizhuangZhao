@@ -8,6 +8,9 @@
  * {@link Staff#performInspection(Inspectable, boolean)} method can inspect a
  * ride, a toilet, or any future inspectable facility such as a car park or a
  * first-aid station, without those types sharing a superclass.</p>
+ *
+ * @author Haizhuang Zhao
+ * @version 1.0
  */
 public class Toilet implements Inspectable {
 

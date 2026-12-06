@@ -17,6 +17,9 @@ import java.util.Queue;
  *
  * <p>This class is <em>abstract</em> so that nobody can create a "generic
  * attraction" that is neither a ride nor a show.</p>
+ *
+ * @author Haizhuang Zhao
+ * @version 1.0
  */
 public abstract class Attraction implements Inspectable {
 

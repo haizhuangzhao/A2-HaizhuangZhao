@@ -4,6 +4,9 @@
  *
  * <p>A ride must be inspected for technical reasons, so it honours the
  * {@link Inspectable} contract (inherited through {@link Attraction}).</p>
+ *
+ * @author Haizhuang Zhao
+ * @version 1.0
  */
 public class Ride extends Attraction {
 

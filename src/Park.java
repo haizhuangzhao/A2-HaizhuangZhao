@@ -14,6 +14,9 @@ import java.util.concurrent.atomic.AtomicInteger;
  * distinct visitors across the whole day: because {@link Visitor} defines
  * equality by ID, the same person admitted to several attractions is only
  * ever counted once.</p>
+ *
+ * @author Haizhuang Zhao
+ * @version 1.0
  */
 public class Park {
 
