@@ -1,0 +1,21 @@
+<Slide style={{ width: 1280, height: 720, padding: 50, background: '#FFFFFF', flexDirection: 'column' }}>
+  <Text style={{ fontSize: 32, color: '#1E4FA8', fontWeight: 'bold', marginBottom: 4 }}>Collections (1/2)</Text>
+  <Text style={{ fontSize: 16, color: '#4A5568', marginBottom: 20 }}>ArrayDeque for the waiting line, ArrayList for the visit history.</Text>
+
+  <Box style={{ flexDirection: 'row', gap: 28, flex: 1, alignItems: 'center' }}>
+    <Box style={{ width: 410, flexDirection: 'column', gap: 16, justifyContent: 'center' }}>
+      <Box style={{ padding: 20, background: '#F0F5FC', borderRadius: 12, border: '1px solid #D6DCE5', flexDirection: 'column', gap: 10 }}>
+        <Text style={{ fontSize: 22, color: '#1E4FA8', fontWeight: 'bold' }}>ArrayDeque — waiting line</Text>
+        <Text style={{ fontSize: 16, color: '#1A2230', lineHeight: 1.5 }}>FIFO ordering with no fixed cap — served strictly in arrival order.</Text>
+      </Box>
+      <Box style={{ padding: 20, background: '#F0F5FC', borderRadius: 12, border: '1px solid #D6DCE5', flexDirection: 'column', gap: 10 }}>
+        <Text style={{ fontSize: 22, color: '#1E4FA8', fontWeight: 'bold' }}>ArrayList — history</Text>
+        <Text style={{ fontSize: 16, color: '#1A2230', lineHeight: 1.5 }}>Allows duplicates (a visitor may ride several cycles) and supports sorting.</Text>
+      </Box>
+    </Box>
+
+    <Box style={{ flex: 1, height: '100%', justifyContent: 'center', alignItems: 'center' }}>
+      <Image src="assets/collections_deque_list.png" style={{ height: 500, width: 480, objectFit: 'contain', borderRadius: 10, border: '1px solid #D6DCE5' }} />
+    </Box>
+  </Box>
+</Slide>

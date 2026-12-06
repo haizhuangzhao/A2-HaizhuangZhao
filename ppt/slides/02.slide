@@ -1,0 +1,21 @@
+<Slide style={{ width: 1280, height: 720, padding: 50, background: '#FFFFFF', flexDirection: 'column' }}>
+  <Text style={{ fontSize: 32, color: '#1E4FA8', fontWeight: 'bold', marginBottom: 4 }}>1. Encapsulation</Text>
+  <Text style={{ fontSize: 16, color: '#4A5568', marginBottom: 20 }}>Fields are private final, set only through validating constructors — external code can never create an invalid state.</Text>
+
+  <Box style={{ flexDirection: 'row', gap: 28, flex: 1, alignItems: 'center' }}>
+    <Box style={{ width: 420, flexDirection: 'column', gap: 16, justifyContent: 'center' }}>
+      <Box style={{ padding: 20, background: '#F0F5FC', borderRadius: 12, border: '1px solid #D6DCE5', flexDirection: 'column', gap: 10 }}>
+        <Text style={{ fontSize: 20, color: '#1E4FA8', fontWeight: 'bold' }}>Why</Text>
+        <Text style={{ fontSize: 16, color: '#1A2230', lineHeight: 1.5 }}>The park's data must always be valid. No setters exist, so a negative age or blank ID can never slip in.</Text>
+      </Box>
+      <Box style={{ padding: 20, background: '#F0F5FC', borderRadius: 12, border: '1px solid #D6DCE5', flexDirection: 'column', gap: 10 }}>
+        <Text style={{ fontSize: 20, color: '#1E4FA8', fontWeight: 'bold' }}>Where</Text>
+        <Text style={{ fontSize: 16, color: '#1A2230', lineHeight: 1.5 }}>Person.java — the constructor throws IllegalArgumentException on any bad value.</Text>
+      </Box>
+    </Box>
+
+    <Box style={{ flex: 1, height: '100%', justifyContent: 'center', alignItems: 'center' }}>
+      <Image src="assets/person_encapsulation.png" style={{ height: 520, width: 455, objectFit: 'contain', borderRadius: 10, border: '1px solid #D6DCE5' }} />
+    </Box>
+  </Box>
+</Slide>

@@ -1,0 +1,21 @@
+<Slide style={{ width: 1280, height: 720, padding: 50, background: '#FFFFFF', flexDirection: 'column' }}>
+  <Text style={{ fontSize: 32, color: '#1E4FA8', fontWeight: 'bold', marginBottom: 4 }}>4. Abstraction</Text>
+  <Text style={{ fontSize: 16, color: '#4A5568', marginBottom: 20 }}>Abstract classes prevent meaningless objects; the Inspectable interface links unrelated types like a Ride and a Toilet.</Text>
+
+  <Box style={{ flexDirection: 'row', gap: 28, flex: 1, alignItems: 'center' }}>
+    <Box style={{ width: 410, flexDirection: 'column', gap: 16, justifyContent: 'center' }}>
+      <Box style={{ padding: 20, background: '#F0F5FC', borderRadius: 12, border: '1px solid #D6DCE5', flexDirection: 'column', gap: 10 }}>
+        <Text style={{ fontSize: 20, color: '#1E4FA8', fontWeight: 'bold' }}>Why</Text>
+        <Text style={{ fontSize: 16, color: '#1A2230', lineHeight: 1.5 }}>Person and Attraction are abstract, so no "generic" object can be created. The interface lets a single performInspection() handle any inspectable thing.</Text>
+      </Box>
+      <Box style={{ padding: 20, background: '#F0F5FC', borderRadius: 12, border: '1px solid #D6DCE5', flexDirection: 'column', gap: 10 }}>
+        <Text style={{ fontSize: 20, color: '#1E4FA8', fontWeight: 'bold' }}>Where</Text>
+        <Text style={{ fontSize: 16, color: '#1A2230', lineHeight: 1.5 }}>Inspectable.java — the contract shared by Ride, Show and Toilet.</Text>
+      </Box>
+    </Box>
+
+    <Box style={{ flex: 1, height: '100%', justifyContent: 'center', alignItems: 'center' }}>
+      <Image src="assets/abstract_inspectable.png" style={{ height: 500, width: 556, objectFit: 'contain', borderRadius: 10, border: '1px solid #D6DCE5' }} />
+    </Box>
+  </Box>
+</Slide>

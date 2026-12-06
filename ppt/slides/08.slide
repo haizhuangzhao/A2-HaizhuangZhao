@@ -1,0 +1,24 @@
+<Slide style={{ width: 1280, height: 720, padding: 50, background: '#FFFFFF', flexDirection: 'column' }}>
+  <Box style={{ position: 'absolute', top: 0, left: 0, width: 1280, height: 8, background: '#1E4FA8' }} />
+
+  <Box style={{ flexDirection: 'row', gap: 36, flex: 1, alignItems: 'center' }}>
+    <Box style={{ width: 430, flexDirection: 'column', gap: 24, justifyContent: 'center' }}>
+      <Text style={{ fontSize: 20, color: '#1E4FA8', fontWeight: 'bold', letterSpacing: 2 }}>SUMMARY</Text>
+      <Text style={{ fontSize: 38, color: '#1A2230', fontWeight: 'bold', lineHeight: 1.2 }}>
+        Four pillars.<br />Four collections.<br />One working system.
+      </Text>
+      <Text style={{ fontSize: 18, color: '#4A5568', lineHeight: 1.6 }}>
+        Encapsulation, inheritance, polymorphism and abstraction shape the design;
+        ArrayDeque, ArrayList, HashMap and HashSet each model the behaviour they store.
+      </Text>
+      <Box style={{ flexDirection: 'column', gap: 6, paddingTop: 16, borderTop: '1px solid #E5E7EB' }}>
+        <Text style={{ fontSize: 15, color: '#4A5568' }}>Repository</Text>
+        <Text style={{ fontSize: 19, color: '#1A2230', fontWeight: 'bold' }}>github.com/haizhuangzhao/A2-HaizhuangZhao</Text>
+      </Box>
+    </Box>
+
+    <Box style={{ flex: 1, height: '100%', justifyContent: 'center', alignItems: 'center' }}>
+      <Image src="assets/class_architecture.png" style={{ height: 439, width: 572, objectFit: 'contain', borderRadius: 10, border: '1px solid #D6DCE5' }} />
+    </Box>
+  </Box>
+</Slide>

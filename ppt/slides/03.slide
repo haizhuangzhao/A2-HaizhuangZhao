@@ -1,0 +1,21 @@
+<Slide style={{ width: 1280, height: 720, padding: 50, background: '#FFFFFF', flexDirection: 'column' }}>
+  <Text style={{ fontSize: 32, color: '#1E4FA8', fontWeight: 'bold', marginBottom: 4 }}>2. Inheritance</Text>
+  <Text style={{ fontSize: 16, color: '#4A5568', marginBottom: 20 }}>Shared state and behaviour are written once in an abstract base, and subclasses only add their differences.</Text>
+
+  <Box style={{ flexDirection: 'row', gap: 28, flex: 1, alignItems: 'center' }}>
+    <Box style={{ width: 420, flexDirection: 'column', gap: 16, justifyContent: 'center' }}>
+      <Box style={{ padding: 20, background: '#F0F5FC', borderRadius: 12, border: '1px solid #D6DCE5', flexDirection: 'column', gap: 10 }}>
+        <Text style={{ fontSize: 20, color: '#1E4FA8', fontWeight: 'bold' }}>Why</Text>
+        <Text style={{ fontSize: 16, color: '#1A2230', lineHeight: 1.5 }}>Staff and Visitor share ID, name and age; Ride and Show share the line, history, operator and cycle counter. Writing them once avoids duplication.</Text>
+      </Box>
+      <Box style={{ padding: 20, background: '#F0F5FC', borderRadius: 12, border: '1px solid #D6DCE5', flexDirection: 'column', gap: 10 }}>
+        <Text style={{ fontSize: 20, color: '#1E4FA8', fontWeight: 'bold' }}>Where</Text>
+        <Text style={{ fontSize: 16, color: '#1A2230', lineHeight: 1.5 }}>Person → Staff / Visitor, and Attraction → Ride / Show.</Text>
+      </Box>
+    </Box>
+
+    <Box style={{ flex: 1, height: '100%', justifyContent: 'center', alignItems: 'center' }}>
+      <Image src="assets/person_inheritance.png" style={{ height: 520, width: 466, objectFit: 'contain', borderRadius: 10, border: '1px solid #D6DCE5' }} />
+    </Box>
+  </Box>
+</Slide>

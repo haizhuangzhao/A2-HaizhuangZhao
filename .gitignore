@@ -12,3 +12,9 @@ does-not-exist.txt
 .vscode/
 .DS_Store
 Thumbs.db
+
+# Slide builder caches
+.cache/
+.slidep/
+ppt/.cache/
+ppt/.slidep/

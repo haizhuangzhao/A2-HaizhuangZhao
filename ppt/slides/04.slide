@@ -1,0 +1,21 @@
+<Slide style={{ width: 1280, height: 720, padding: 50, background: '#FFFFFF', flexDirection: 'column' }}>
+  <Text style={{ fontSize: 32, color: '#1E4FA8', fontWeight: 'bold', marginBottom: 4 }}>3. Polymorphism</Text>
+  <Text style={{ fontSize: 16, color: '#4A5568', marginBottom: 20 }}>The abstract canRunCycle() is overridden differently by Ride and Show; runCycle() calls it without knowing the kind.</Text>
+
+  <Box style={{ flexDirection: 'row', gap: 28, flex: 1, alignItems: 'center' }}>
+    <Box style={{ width: 400, flexDirection: 'column', gap: 16, justifyContent: 'center' }}>
+      <Box style={{ padding: 20, background: '#F0F5FC', borderRadius: 12, border: '1px solid #D6DCE5', flexDirection: 'column', gap: 10 }}>
+        <Text style={{ fontSize: 20, color: '#1E4FA8', fontWeight: 'bold' }}>Ride</Text>
+        <Text style={{ fontSize: 16, color: '#1A2230', lineHeight: 1.5 }}>Runs only when someone is waiting — does nothing when the line is empty.</Text>
+      </Box>
+      <Box style={{ padding: 20, background: '#F0F5FC', borderRadius: 12, border: '1px solid #D6DCE5', flexDirection: 'column', gap: 10 }}>
+        <Text style={{ fontSize: 20, color: '#1E4FA8', fontWeight: 'bold' }}>Show</Text>
+        <Text style={{ fontSize: 16, color: '#1A2230', lineHeight: 1.5 }}>Runs whether or not anyone is waiting — a performance goes ahead even to an empty house.</Text>
+      </Box>
+    </Box>
+
+    <Box style={{ flex: 1, height: '100%', justifyContent: 'center', alignItems: 'center' }}>
+      <Image src="assets/ride_show_polymorphism.png" style={{ height: 500, width: 531, objectFit: 'contain', borderRadius: 10, border: '1px solid #D6DCE5' }} />
+    </Box>
+  </Box>
+</Slide>
