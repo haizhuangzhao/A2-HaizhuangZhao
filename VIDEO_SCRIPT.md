@@ -3,11 +3,11 @@
 **Speaker:** Haizhuang Zhao
 **Project:** Theme Park Attraction & Visitor Management System
 
-约 480 词，语速平稳时约 3.5 分钟，远在 5 分钟限制之内。每段同步标注对应 PPT 页码与需展示的代码位置。
+Around 480 words, about 3.5 minutes at a steady pace — well within the 5-minute limit. Each section notes the corresponding slide number and the code location to show.
 
 ---
 
-## Opening (0:00 - 0:15) — P1 封面
+## Opening (0:00 - 0:15) — P1 Cover
 
 > "Hi, I'm Haizhuang Zhao, and this is my Assessment 2 solution — a theme park
 > attraction and visitor management system. It models the staff who run the
@@ -117,7 +117,7 @@
 
 ## Recording Tips
 
-- 语速平稳（约 140 词/分钟）；本稿约 480 词，约 3.5 分钟，仍有约 1.5 分钟余量。
-- 讲哪个点就把对应文件翻到那一处，代码定位已在每段括号里标出。
-- 录 IDE 屏幕（讲代码时）与 PPT（讲设计时）交替，或并排分屏。
-- 建议先完整演练一遍，重点熟记类名（Person、Attraction、Ride、Show、Inspectable、Park、ParkIO）。
+- Keep a steady pace (about 140 words/min); this script is about 480 words, roughly 3.5 minutes, leaving about 1.5 minutes of buffer.
+- For each point, scroll the corresponding file to the location noted in the parentheses of that section.
+- Alternate between recording the IDE screen (for code) and the PPT (for design), or show them side by side.
+- Rehearse once first, and memorise the key class names (Person, Attraction, Ride, Show, Inspectable, Park, ParkIO).
