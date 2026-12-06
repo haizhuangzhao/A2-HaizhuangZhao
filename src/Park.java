@@ -109,15 +109,18 @@ public class Park {
     }
 
     /**
-     * Returns the shared {@link AtomicInteger} used to tally visitors served
-     * across all attractions. Attractions increment this as they run, and
-     * because it is atomic, the final count is always correct even when many
-     * attractions update it at the same time.
+     * Atomically adds {@code n} visitors to the park-wide tally. Attractions
+     * call this as they complete a cycle, and because the underlying counter
+     * is atomic, the final count stays correct even when many attractions
+     * update it at the same time.
      *
-     * @return the shared tally
+     * @param n the number of visitors to add (must be non-negative)
      */
-    public AtomicInteger getTotalServedCounter() {
-        return totalServed;
+    public void recordServed(int n) {
+        if (n < 0) {
+            throw new IllegalArgumentException("Cannot record a negative count: " + n);
+        }
+        totalServed.addAndGet(n);
     }
 
     /**

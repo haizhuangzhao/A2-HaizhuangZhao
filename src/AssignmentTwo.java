@@ -316,14 +316,11 @@ public class AssignmentTwo {
             show.joinLine(new Visitor("21" + (i + 1), "Showgoer" + (i + 1), 30 + i));
         }
 
-        // A shared tally maintained atomically as attractions run.
-        java.util.concurrent.atomic.AtomicInteger total = park.getTotalServedCounter();
-
         Runnable rideTask = () -> {
             for (int i = 0; i < 3; i++) {
                 int served = ride.runCycle();
                 if (served > 0) {
-                    total.addAndGet(served);
+                    park.recordServed(served);
                 }
             }
         };
@@ -331,7 +328,7 @@ public class AssignmentTwo {
             for (int i = 0; i < 3; i++) {
                 int served = show.runCycle();
                 if (served > 0) {
-                    total.addAndGet(served);
+                    park.recordServed(served);
                 }
             }
         };
@@ -347,7 +344,7 @@ public class AssignmentTwo {
             Thread.currentThread().interrupt();
         }
 
-        System.out.println("Final park-wide total visitors served: " + total.get());
+        System.out.println("Final park-wide total visitors served: " + park.getTotalServed());
         System.out.println();
         System.out.println("=== Simulation complete ===");
     }
